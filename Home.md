@@ -21,6 +21,8 @@ Datahakemisto(User database directory)| C:\Program Files\Microsoft SQL Server\MS
 Transaktioloki (User database log directory)| C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data
 Varmuskopiot (Backup directory)| C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Backup
 
+Asennuksen jälkeen tehdään palomuurisääntö, joka sallii liikkenteen TCP-portiin1433 kaikista verkoista (toimialue, yksityi)
+
 
 
 
