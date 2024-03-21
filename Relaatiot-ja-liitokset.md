@@ -5,3 +5,5 @@ Taulujen välisiä relaatioita on esim. seuraavat:
 * Yksi-yhteen -> turha
 * Yksi-moneen -> tavoite 
 * Monta-moneen -> puretaan välittävän käsitteen (taulun) avulla kahdeksi yksi-moneen-relaatioksi
+![image](https://github.com/dildorababaerova/MicrosortSQLServer/assets/122268271/43aeecff-3dad-415c-a927-d4e00f85bfc1)
+
