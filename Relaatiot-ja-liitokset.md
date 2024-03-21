@@ -7,4 +7,10 @@ Taulujen välisiä relaatioita on esim. seuraavat:
 * Monta-moneen -> puretaan välittävän käsitteen (taulun) avulla kahdeksi yksi-moneen-relaatioksi
 ![image](https://github.com/dildorababaerova/MicrosortSQLServer/assets/122268271/9eeba7e1-0def-401e-9188-4e14d0bc48bb)
 
+Ylläolevassa kuvassa on yksi_moneen-relaatio `Tyäntekijä`-taulun ja `Liittymä`- taulun välillä. Pallo tarkoittaa nollaa, pystyviiva yhtä ja haarukka montaa. Relaation tyyppi luetaan "yhdellä työntekijällä on nolla, yksi tai monta liittymä".  Kuvassa standari kuva
+
+![image](https://github.com/dildorababaerova/MicrosortSQLServer/assets/122268271/8c84fc95-5cda-496a-9a86-33871853491c)
+
+
+
 
