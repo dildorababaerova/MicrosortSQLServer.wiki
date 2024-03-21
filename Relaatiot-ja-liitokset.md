@@ -81,7 +81,52 @@ FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.Tyonte
 ```
 
 
+Sisäliitos kolmen tauluulun välillä
+```
+--Sisäliitos taulujen välillä
+SELECT Sukunumi, Etunimi, Puhelinnumero
+FROM Tyontekija INNER JOIN Liittyma ON Tyontekija.TyontekijaID = Liittyma.TyonteikijaID
+INNER JOIN Liittymatyyppi ON Liittyma.LiittymätyyppiID = Liittymatyyppi.LiittymatyyppiID
+```
 
+## Vasen ja oikea ulkoliitos
+
+Sisäliitos näyttää vain ne rivit joka taulun rivit  
+
+```
+USE Henkilosto
+GO
+
+
+--Vasen liitos taulujen välillä
+SELECT Sukunumi, Etunimi, Puhelinnumero
+FROM Tyontekija LEFT JOIN Liittyma ON 
+Tyontekija.TyontekijaID = Liittyma.TyonteikijaID
+
+
+```
+![image](https://github.com/dildorababaerova/MicrosortSQLServer/assets/122268271/6ac92db1-d829-480c-b4a3-c0b8ff468834)
+
+```
+USE Henkilosto
+GO
+
+
+--Vasen liitos taulujen välillä
+SELECT Sukunumi, Etunimi, Puhelinnumero
+FROM Tyontekija RIGHT JOIN Liittyma ON 
+Tyontekija.TyontekijaID = Liittyma.TyonteikijaID
+
+
+```
+
+FULL OUTER JOIN 
+![image](https://github.com/dildorababaerova/MicrosortSQLServer/assets/122268271/2c7fd0a8-c2fc-44f8-acfb-3cdd09a5063b)
+SQL Server tukee muotoa ``LEFT JOIN`, jolloin  `OUTER`-sanan voi jättää pois. Koska koodissa `Työntekija `- taulu on `Liittymä`- Taulun vasemalla puolella, käytetään `LEFT JOIN` -liitosta.
+
+## Luonnollinen liitos
+
+SQL Server ei tue luonnollista liitosta. Joissakin muissa SQL -murteissa, esim. PostgreSQL:SSA se on tuettu. Jos taulussa on saman nimisiä 
 
 
 
